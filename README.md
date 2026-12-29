@@ -73,11 +73,12 @@ Detailed wiring diagrams:
 ├── docs/
 │   ├── k892m-notes.md                         board terminals, DIP switches, measurements
 │   ├── wiring.md                              wire list W1-W22, GPIO map, circuits
+│   ├── enclosure.md                           3D-printed enclosure model and layout
 │   ├── bill-of-materials.md
 │   ├── commissioning.md                       measurements before wiring, test checklist
 │   ├── design-notes.md                        decisions, what did not work, alternatives
 │   ├── safety.md
-│   └── images/                                wiring diagrams (SVG)
+│   └── images/                                wiring diagrams (SVG) and enclosure renders (PNG)
 └── esphome/
     ├── garage-tau.yaml                        firmware configuration
     └── secrets.yaml.example
@@ -92,18 +93,20 @@ Detailed wiring diagrams:
    ```
 1. **Check that your installation matches** [what this project assumes](docs/k892m-notes.md#what-this-project-assumes). In particular: K892M, limit switches installed, and 5 V on the M5 limit signals.
 2. **Take the measurements** in [docs/commissioning.md](docs/commissioning.md) *before* connecting anything.
-3. **Build the hardware** following [docs/wiring.md](docs/wiring.md) and the [bill of materials](docs/bill-of-materials.md). A parametric OpenSCAD model for a partitioned 3D-printed enclosure is available in [`3d-printed-case/k892m-smart-garage-enclosure.scad`](3d-printed-case/k892m-smart-garage-enclosure.scad), and reference hardware PDFs live in [`datasheets/`](datasheets/).
-4. **Prepare the secrets:**
+3. **Wire the electronics** following [docs/wiring.md](docs/wiring.md) and the [bill of materials](docs/bill-of-materials.md). Reference hardware PDFs live in [`datasheets/`](datasheets/).
+4. **Prepare the enclosure** either buying a suitable box or 3D-printing the parametric OpenSCAD model described in [docs/enclosure.md](docs/enclosure.md).
+Install the electronics into the enclosure and hook that to the garage door.
+5. **Prepare the secrets:**
    ```bash
    cp esphome/secrets.yaml.example esphome/secrets.yaml
    openssl rand -base64 32      # paste the output as api_encryption_key
    ```
-5. **Flash** (first time over USB, then over the air):
+6. **Flash** (first time over USB, then over the air):
    ```bash
    esphome run esphome/garage-tau.yaml
    ```
    Then add the device in Home Assistant (ESPHome integration) using the same encryption key.
-6. **Run the commissioning checklist** in [docs/commissioning.md](docs/commissioning.md). Do not skip the safety tests.
+7. **Run the commissioning checklist** in [docs/commissioning.md](docs/commissioning.md). Do not skip the safety tests.
 
 ## Home Assistant entities
 
