@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  # see https://github.com/esphome/esphome-project-template/tree/main/.github/workflows
+  build:
+    name: Build ESPHome project
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v6
+      - name: Prepare dummy secrets.yaml
+        run: |
+          cp esphome/secrets.yaml.example esphome/secrets.yaml
+          KEY=$(openssl rand -base64 32)
+          sed -i "s|REPLACE_WITH_BASE64_KEY|${KEY}|" esphome/secrets.yaml
+      - name: ESPHome
+        uses: esphome/build-action@v7
+        with:
+          yaml-file: esphome/garage-tau.yaml
+          version: stable
