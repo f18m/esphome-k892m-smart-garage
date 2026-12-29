@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 688" width="680" height="688" role="img" xmlns:c2pa="http://c2pa.org/manifest">
+<title>K892M system wiring</title><desc>Four blocks: limit switches on M5 to the perfboard dividers, motor 2 terminals 23-24 to the AC Detection Module, relay on terminals 16-18, mains terminals 1-2 to the 5 V supply, and the two junction nodes.</desc>
+<style>
+text{font-family:Arial,Helvetica,sans-serif;font-size:12px;fill:#5F5E5A;dominant-baseline:central}
+.th{font-size:13px;font-weight:600;fill:#2C2C2A}
+.ts{fill:#5F5E5A}
+.box{fill:#FFFFFF;stroke:#B4B2A9;stroke-width:1}
+.gray{fill:#F1EFE8;stroke:#888780;stroke-width:1}
+.red{fill:#FCEBEB;stroke:#A32D2D;stroke-width:1}
+</style>
+<rect width="680" height="688" fill="#FFFFFF"/>
+<line x1="16" y1="22" x2="40" y2="22" stroke="#1D9E75" stroke-width="2"/>
+<text class="ts" x="46" y="22" text-anchor="start">signal</text>
+<line x1="130" y1="22" x2="154" y2="22" stroke="#EF9F27" stroke-width="2"/>
+<text class="ts" x="160" y="22" text-anchor="start">+5 V / 3.3 V</text>
+<line x1="244" y1="22" x2="268" y2="22" stroke="#878787" stroke-width="2"/>
+<text class="ts" x="274" y="22" text-anchor="start">GND</text>
+<line x1="334" y1="22" x2="358" y2="22" stroke="#E24B4A" stroke-width="2"/>
+<text class="ts" x="364" y="22" text-anchor="start">230 V (danger)</text>
+<rect class="gray" x="16" y="44" width="140" height="120" rx="8"/>
+<text class="th" x="86" y="62" text-anchor="middle">K892M · M5</text>
+<text class="ts" x="86" y="78" text-anchor="middle">limit switches, 5 V</text>
+<text class="ts" x="148" y="96" text-anchor="end">PIN4 FCC</text>
+<text class="ts" x="148" y="122" text-anchor="end">PIN5 FCA</text>
+<text class="ts" x="148" y="148" text-anchor="end">PIN3 GND</text>
+<rect class="gray" x="250" y="44" width="170" height="120" rx="8"/>
+<text class="th" x="335" y="62" text-anchor="middle">Perfboard</text>
+<text class="ts" x="335" y="78" text-anchor="middle">2 dividers 100k+200k</text>
+<text class="ts" x="258" y="96" text-anchor="start">CLOSED</text>
+<text class="ts" x="258" y="122" text-anchor="start">OPEN</text>
+<text class="ts" x="258" y="148" text-anchor="start">GND</text>
+<text class="ts" x="412" y="96" text-anchor="end">CLOSED</text>
+<text class="ts" x="412" y="122" text-anchor="end">OPEN</text>
+<text class="ts" x="412" y="148" text-anchor="end">GND</text>
+<line x1="156" y1="96" x2="250" y2="96" stroke="#1D9E75" stroke-width="2"/>
+<text class="ts" x="203" y="88" text-anchor="middle">W8</text>
+<line x1="156" y1="122" x2="250" y2="122" stroke="#1D9E75" stroke-width="2"/>
+<text class="ts" x="203" y="114" text-anchor="middle">W9</text>
+<line x1="156" y1="148" x2="250" y2="148" stroke="#878787" stroke-width="2"/>
+<text class="ts" x="203" y="140" text-anchor="middle">W10</text>
+<line x1="420" y1="96" x2="470" y2="96" stroke="#1D9E75" stroke-width="2"/>
+<rect class="box" x="470" y="85" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="96" text-anchor="start">W1 → ESP32 D32</text>
+<line x1="420" y1="122" x2="470" y2="122" stroke="#1D9E75" stroke-width="2"/>
+<rect class="box" x="470" y="111" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="122" text-anchor="start">W2 → ESP32 D33</text>
+<line x1="420" y1="148" x2="470" y2="148" stroke="#878787" stroke-width="2"/>
+<rect class="box" x="470" y="137" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="148" text-anchor="start">W11 → GND node</text>
+<rect class="red" x="16" y="180" width="140" height="120" rx="8"/>
+<text class="th" x="86" y="198" text-anchor="middle">K892M</text>
+<text class="ts" x="86" y="214" text-anchor="middle">terminals 23-24 (motor 2)</text>
+<text class="ts" x="148" y="244" text-anchor="end">23 (common)</text>
+<text class="ts" x="148" y="270" text-anchor="end">24 (opening)</text>
+<rect class="red" x="250" y="180" width="170" height="120" rx="8"/>
+<text class="th" x="335" y="198" text-anchor="middle">AC Detection Module</text>
+<text class="ts" x="335" y="214" text-anchor="middle">in parallel with motor 2</text>
+<text class="ts" x="258" y="244" text-anchor="start">IN 230 V</text>
+<text class="ts" x="258" y="270" text-anchor="start">IN 230 V</text>
+<text class="ts" x="412" y="232" text-anchor="end">OUT</text>
+<text class="ts" x="412" y="258" text-anchor="end">VCC</text>
+<text class="ts" x="412" y="284" text-anchor="end">GND</text>
+<line x1="156" y1="244" x2="250" y2="244" stroke="#E24B4A" stroke-width="2"/>
+<text class="ts" x="203" y="236" text-anchor="middle">W12</text>
+<line x1="156" y1="270" x2="250" y2="270" stroke="#E24B4A" stroke-width="2"/>
+<text class="ts" x="203" y="262" text-anchor="middle">W13</text>
+<line x1="420" y1="232" x2="470" y2="232" stroke="#1D9E75" stroke-width="2"/>
+<rect class="box" x="470" y="221" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="232" text-anchor="start">W3 → ESP32 D27</text>
+<line x1="420" y1="258" x2="470" y2="258" stroke="#EF9F27" stroke-width="2"/>
+<rect class="box" x="470" y="247" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="258" text-anchor="start">W4 ← ESP32 3V3</text>
+<line x1="420" y1="284" x2="470" y2="284" stroke="#878787" stroke-width="2"/>
+<rect class="box" x="470" y="273" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="284" text-anchor="start">W14 → GND node</text>
+<rect class="gray" x="16" y="316" width="140" height="120" rx="8"/>
+<text class="th" x="86" y="334" text-anchor="middle">K892M</text>
+<text class="ts" x="86" y="350" text-anchor="middle">terminals 16-18</text>
+<text class="ts" x="148" y="380" text-anchor="end">M16 (common)</text>
+<text class="ts" x="148" y="406" text-anchor="end">M18 (input)</text>
+<rect class="gray" x="250" y="316" width="170" height="120" rx="8"/>
+<text class="th" x="335" y="334" text-anchor="middle">Relay module</text>
+<text class="ts" x="335" y="350" text-anchor="middle">dry contact</text>
+<text class="ts" x="258" y="380" text-anchor="start">COM</text>
+<text class="ts" x="258" y="406" text-anchor="start">NO</text>
+<text class="ts" x="412" y="368" text-anchor="end">IN</text>
+<text class="ts" x="412" y="394" text-anchor="end">VCC</text>
+<text class="ts" x="412" y="420" text-anchor="end">GND</text>
+<line x1="156" y1="380" x2="250" y2="380" stroke="#1D9E75" stroke-width="2"/>
+<text class="ts" x="203" y="372" text-anchor="middle">W15</text>
+<line x1="156" y1="406" x2="250" y2="406" stroke="#1D9E75" stroke-width="2"/>
+<text class="ts" x="203" y="398" text-anchor="middle">W16</text>
+<line x1="420" y1="368" x2="470" y2="368" stroke="#1D9E75" stroke-width="2"/>
+<rect class="box" x="470" y="357" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="368" text-anchor="start">W5 ← ESP32 D26</text>
+<line x1="420" y1="394" x2="470" y2="394" stroke="#EF9F27" stroke-width="2"/>
+<rect class="box" x="470" y="383" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="394" text-anchor="start">W17 ← +5 V node</text>
+<line x1="420" y1="420" x2="470" y2="420" stroke="#878787" stroke-width="2"/>
+<rect class="box" x="470" y="409" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="420" text-anchor="start">W18 → GND node</text>
+<rect class="red" x="16" y="452" width="140" height="120" rx="8"/>
+<text class="th" x="86" y="470" text-anchor="middle">K892M</text>
+<text class="ts" x="86" y="486" text-anchor="middle">terminals 1-2 (mains)</text>
+<text class="ts" x="148" y="520" text-anchor="end">1 live</text>
+<text class="ts" x="148" y="548" text-anchor="end">2 neutral</text>
+<rect class="red" x="250" y="452" width="170" height="120" rx="8"/>
+<text class="th" x="335" y="470" text-anchor="middle">5 V supply</text>
+<text class="ts" x="335" y="486" text-anchor="middle">230 V to 5 V, 3 A</text>
+<text class="ts" x="258" y="520" text-anchor="start">L</text>
+<text class="ts" x="258" y="548" text-anchor="start">N</text>
+<text class="ts" x="412" y="520" text-anchor="end">+5 V</text>
+<text class="ts" x="412" y="548" text-anchor="end">GND</text>
+<line x1="156" y1="520" x2="186" y2="520" stroke="#E24B4A" stroke-width="2"/>
+<rect class="box" x="186" y="510" width="50" height="20" rx="4"/>
+<text class="ts" x="211" y="520" text-anchor="middle">1 A</text>
+<line x1="236" y1="520" x2="250" y2="520" stroke="#E24B4A" stroke-width="2"/>
+<line x1="156" y1="548" x2="250" y2="548" stroke="#E24B4A" stroke-width="2"/>
+<text class="ts" x="171" y="506" text-anchor="middle">W19</text>
+<text class="ts" x="203" y="540" text-anchor="middle">W20</text>
+<line x1="420" y1="520" x2="470" y2="520" stroke="#EF9F27" stroke-width="2"/>
+<rect class="box" x="470" y="509" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="520" text-anchor="start">W21 → +5 V node</text>
+<line x1="420" y1="548" x2="470" y2="548" stroke="#878787" stroke-width="2"/>
+<rect class="box" x="470" y="537" width="194" height="22" rx="4"/>
+<text class="ts" x="480" y="548" text-anchor="start">W22 → GND node</text>
+<rect class="gray" x="16" y="588" width="314" height="60" rx="8"/>
+<text class="th" x="173" y="610" text-anchor="middle">+5 V node · Wago 3-way</text>
+<text class="ts" x="173" y="630" text-anchor="middle">W6 · W17 · W21</text>
+<rect class="gray" x="350" y="588" width="314" height="60" rx="8"/>
+<text class="th" x="507" y="610" text-anchor="middle">GND node · Wago 5-way</text>
+<text class="ts" x="507" y="630" text-anchor="middle">W7 · W11 · W14 · W18 · W22</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozY2RiNmY4ZS1hNzgyLTQ5MGItOGVjNS1hZTk5NWIxNWJiNmEAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGqCNP/9Hxt/kDxGOEp1rf4AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjZWUxZmY5MC0wYTUyLTQwY2QtYTdkZC1mODE0ZmRjNDg2NThscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoenBR2BqMsKJ3mnESx4uUlgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggsNMVkU3L1igO9y5ASG2swqLwR3tN5anPAPisSGSUcfCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIHmzIKuE9jjWJygvK/po9kAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYICVd0OmA0mVUcR826j3WNQKXIu1+PT3DoglW/atadS0tZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSTBZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjNjZGI2ZjhlLWE3ODItNDkwYi04ZWM1LWFlOTk1YjE1YmI2YS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjRiMTZhYTk1LTgxNjYtNGZkOS1hZmU5LThkYzJiNDg3MjJmN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCw0xWRTcvWKA73LkBIbazCovBHe03lqc8A+KxIZJRx8KJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggoIq0L6gFP5Y9098Hxw1zyuUog0bJI4W/DcGlY0L/YsWiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggCcbURoc/4s4ZEdwndXKgm8ry2R3QMwIB8wGv/PK/IQt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGN9WuRcitMrn8E4wesXnTRg4AJeHaII3VAUES+gVLkDydlSSfjrZIihiO6gaq2nRtzDvYF3JtBg3ewRu+YKNzM=</c2pa:manifest></metadata></svg>

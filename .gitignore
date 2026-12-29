@@ -1,0 +1,11 @@
+# ESPHome
+.esphome/
+esphome/.esphome/
+esphome/secrets.yaml
+*.bin
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
