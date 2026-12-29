@@ -34,4 +34,4 @@ Closing a door you cannot see is dangerous. Before enabling it:
 
 ## Disclaimer
 
-This is an independent community project, not affiliated with TAU S.r.l. It has not been certified against EN 12453 / EN 12445 or any other standard. Modifications may affect the warranty and the compliance of your installation. You are responsible for your installation; the authors accept no liability.
+This is an independent community project, not affiliated with [TAU S.r.l. (TAU Moving Life)](https://tauitalia.com/). It has not been certified against EN 12453 / EN 12445 or any other standard. Modifications may affect the warranty and the compliance of your installation. You are responsible for your installation; the authors accept no liability.

@@ -1,6 +1,6 @@
 # Notes on the TAU K892M board
 
-What this project relies on, and what was measured. Based on the TAU installation guide *D-MNL0K892M rev. 21 (SW 3.10)* and on measurements on **one installation**. It does not replace the official manual: always check it against your board.
+What this project relies on, and what was measured. Based on the TAU installation guide [*D-MNL0K892M rev. 21 (SW 3.10)* (IT)](../datasheets/scheda-controllo-D_MNL0K892M_IT.pdf) and on measurements on **one installation**. It does not replace the official manual: always check it against your board.
 
 ## What this project assumes
 

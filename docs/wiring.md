@@ -49,7 +49,7 @@ Junctions: a **3-way** Wago for +5 V (W6, W17, W21) and a **5-way** Wago for GND
 | 3V3 | AC Detection Module supply | Power |
 | 0, 2, 12, 15 | **Do not use** (strapping pins, undefined state at boot) | - |
 
-Pin order differs between DevKit variants: check the silkscreen labels (D32, D33, D26, D27, VIN, 3V3, GND) on your board.
+Pin order differs between DevKit variants: check the silkscreen labels (D32, D33, D26, D27, VIN, 3V3, GND) on your board and compare with the [DOIT ESP32 DevKit v1 schematic](../datasheets/DOIT-ESP32-DevKit-V1-schematics.pdf).
 
 ## Limit switch dividers (M5 to ESP32)
 
@@ -109,4 +109,4 @@ M5 pin 3 (GND) ────────────────┴──── E
 - Take its mains input from terminals 1-2 of the K892M, **with a 1 A fuse or breaker** on the live wire (the board's own 6.3 A fuse does not protect this wiring).
 - **Do not power the ESP32 from the board's 24 V AUX output.**
 - Do not connect USB and VIN at the same time unless your board has the protection diode.
-- Keep the 230 V parts in a separate, insulated enclosure from the low-voltage parts.
+- Keep the 230 V parts separated from the low-voltage parts in separate or partitioned insulated enclosures. The 3D-printed enclosure model [`3d-printed-case/k892m-smart-garage-enclosure.scad`](../3d-printed-case/k892m-smart-garage-enclosure.scad) provides a 240 × 100 × 75 mm partitioned box with an internal 230 V divider wall, standoffs for all four PCBs (with taller 35 mm standoffs under the ESP32) and two 15 × 15 mm terminal blocks (`5V` / `3.3V`), side mounting holes for the Mean Well supply, embossed floor labels, and a `view` switch (`"print"`, `"assembled"`, `"base"`, `"lid"`, `"layout"`).
