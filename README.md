@@ -11,6 +11,10 @@ The board's own logic and safety functions are **not modified**. The ESP32 only 
 
 ## What you get
 
+![Smart garage installation overview](docs/photos/overview.jpg)
+
+More installation and board photos are in the [hardware photos](docs/photos.md) page.
+
 - A Home Assistant **cover** with Open / Close / Stop. Open and Close really choose the direction, even when the door is stopped mid-travel (see [How direction is handled](#how-direction-is-handled)).
 - **Door state** text sensor: `Closed`, `Opening`, `Open`, `Closing`, `Stopped mid-travel`.
 - **Door moving** binary sensor, from the motor voltage.
@@ -78,7 +82,9 @@ Detailed wiring diagrams:
 │   ├── commissioning.md                       measurements before wiring, test checklist
 │   ├── design-notes.md                        decisions, what did not work, alternatives
 │   ├── safety.md
-│   └── images/                                wiring diagrams (SVG) and enclosure renders (PNG)
+│   ├── photos.md                               installation and board photos
+│   ├── photos/                                 installation and K892M hardware photos
+│   └── images/                                 wiring diagrams (SVG) and enclosure renders (PNG)
 └── esphome/
     ├── garage-tau.yaml                        firmware configuration
     └── secrets.yaml.example
